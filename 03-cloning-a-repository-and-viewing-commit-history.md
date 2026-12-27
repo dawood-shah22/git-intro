@@ -1,138 +1,429 @@
-Cloning a Git Repository and Viewing Commits
-1. Introduction
-Git is a distributed version control system used to track changes in files and manage source code projects.
+PS C:\Users\HP\Downloads\verventech repo> cd .\Networking\
+PS C:\Users\HP\Downloads\verventech repo\Networking> git log
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
 
-Two important Git operations are:
-1. Cloning a Repository: Creating a local copy of a remote Git repository.
-2. Viewing Commits: Checking the history of changes made to a repository.
-These operations help developers download projects, understand their history, and collaborate with other developers.
-2. What is Git Cloning?
-Git cloning is the process of copying an existing remote repository from platforms like GitHub to your local computer.
+    .\5-lan-topotogies.md
 
-When you clone a repository, Git downloads:
-- Project files and folders.
-- Commit history.
-- Branch information.
-- Repository configuration.
-Syntax
-git clone <repository-url>
-Example
-git clone https://github.com/username/project.git
-This command downloads the repository to your computer.
-3. Steps to Clone a Git Repository
-Step 1: Open GitHub
-1. Visit GitHub.
-2. Open the repository you want to download.
-3. Click the Code button.
-4. Copy the HTTPS repository URL.
-Step 2: Open VS Code or Terminal
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
 
-Open the terminal in VS Code.
+    update file of a file
 
-Step 3: Clone the Repository
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
 
-Run:
-git clone https://github.com/username/project.git
-Step 4: Enter the Repository Folder
-cd project
-Step 5: Check Repository Status
-git status
-This command displays the current status of your working directory.
-4. What is a Git Commit?
-A commit is a snapshot of changes made to a project at a particular point in time.
+    .\ip-and-dns.md
+Cannot edit standard input  (press RETURN)
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
 
-Each commit contains:
-- Commit ID (hash).
-- Author name.
-- Commit date.
-- Commit message.
-- Changes recorded in that commit.
-Example
-git add .
-git commit -m "Added network notes"
-Here:
-- git add . stages the changes.
-- git commit saves the staged changes.
-- -m adds a commit message.
-5. Viewing Git Commits
-Git provides different commands to view the commit history.
-1. View Complete Commit History
-git log
-Displays:
-- Commit ID.
-- Author.
-- Date.
-- Commit message.
-2. View Commits in One Line
-git log --oneline
-Displays commit history in a short format.
+    .\5-lan-topotogies.md
 
-Example:
-a1b2c3d Added network notes
-e4f5g6h Updated README file
-i7j8k9l Initial commit
-3. View Detailed Commit Information
-git show
-Displays information about the latest commit, including the changes made.
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
 
-To view a specific commit:
-git show <commit-id>
-4. View Commit History with Graph
-git log --oneline --graph --all
-This command displays commits in a graphical representation.
+    update file of a file
 
-It helps understand branches and how they connect.
-5. View the Latest Three Commits
-git log -3
-Displays the latest three commits.
-6. Important Git Commands
-Command	Description
-git clone <URL>	Clones a remote repository
-git status	Checks repository status
-git add .	Stages changes
-"git commit -m ""message"""	Creates a commit
-git log	Displays commit history
-git log --oneline	Displays short commit history
-git show	Displays commit details
-git log -3	Displays the latest three commits
-git pull	Downloads and integrates remote changes
-git branch	Lists local branches
-7. Difference Between Git Clone and Git Pull
-Git Clone	Git Pull
-Downloads a repository for the first time.	Updates an existing local repository.
-Creates a local repository.	Integrates remote changes.
-Used when starting work on an existing project.	Used to get the latest changes.
-Command: git clone	Command: git pull
-8. Practical Example
-![git clone practical example screenshot](<Screenshot 2026-12-26 175934.png>)
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
 
+    .\ip-and-dns.md
 
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
 
+    .\5-lan-topotogies.md
 
-Suppose you want to download a project from GitHub and check its commit history.
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
 
-Follow these steps:
+    update file of a file
 
-Step 1: Clone the repository
-git clone https://github.com/octocat/Hello-World.git
-Step 2: Open the project folder
-cd Hello-World
-Step 3: Check repository status
-git status
-Step 4: View commit history
-git log
-Step 5: View commits in short format
-git log --oneline
-Step 6: View commit details
-git show
-You have now successfully cloned a Git repository and explored its commit history.
-9. Advantages of Git Cloning and Viewing Commits
-1. Makes it easy to download projects from GitHub.
-2. Helps developers work on existing projects.
-3. Maintains the complete project history.
-4. Makes it easier to track changes.
-5. Helps identify who made particular changes.
-6. Supports collaboration between developers.
-7. Helps understand project development over time.
-10. Conclusion
-Cloning a Git repository allows developers to create a local copy of a remote project. Viewing commits helps developers understand the history of changes made to that project
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+No matching bracket  (press RETURN)
+
+...skipping...
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+commit 734fe919c6bfb6323443ca4c681cb660acde9ac0
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+commit 734fe919c6bfb6323443ca4c681cb660acde9ac0
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:13:06 2026 +0530
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+commit 734fe919c6bfb6323443ca4c681cb660acde9ac0
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:13:06 2026 +0530
+
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+commit 734fe919c6bfb6323443ca4c681cb660acde9ac0
+...skipping...
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+:
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+
+commit cdd3fcfef9e11e1a93edfc84bd5e32673c6b1dcd
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:15:42 2026 +0530
+
+    delete file
+
+commit 1964b3ef05391e7a8d3a9f77b9148af72affcc81
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:14:36 2026 +0530
+
+    update file name
+
+:
+
+git log -n5
+PS C:\Users\HP\Downloads\verventech repo\Networking> git log -n5
+commit 6c0c5470fb8667951f2ebdc6875d23ba5ea8f91d (HEAD -> main, origin/main, origin/HEAD)
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Wed Dec 23 02:59:01 2026 +0530
+
+    .\5-lan-topotogies.md
+
+commit cd32b469f03511911bc2a565799b5db6e45d04a3
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:25:38 2026 +0530
+
+    update file of a file
+
+commit c0a3c83d6c682d468eacdc8b47f30eac04787d5e
+Author: dawood-shah22 <dawoodamin5915@gmail.com>
+Date:   Sun Dec 20 00:20:47 2026 +0530
+
+    .\ip-and-dns.md
+:
